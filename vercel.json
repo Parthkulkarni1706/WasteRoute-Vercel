@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": { "api/gateway.js": { "maxDuration": 60 } },
+  "rewrites": [
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/driver", "destination": "/index.html" },
+    { "source": "/citizen", "destination": "/index.html" },
+    { "source": "/healthz", "destination": "/api/gateway?route=/healthz" }
+  ]
+}

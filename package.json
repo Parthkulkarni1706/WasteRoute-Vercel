@@ -1,0 +1,36 @@
+{
+  "name": "wasteroute",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite build && node server.js",
+    "build": "vite build",
+    "test": "node --test",
+    "mobile": "vite build && node server.js --mobile",
+    "serve": "node server.js",
+    "local": "vite build && node server.js --local"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.1",
+    "jsonwebtoken": "^9.0.2",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.540.0",
+    "mongoose": "^8.18.0",
+    "nodemailer": "^7.0.13",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "recharts": "^2.15.4",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.12",
+    "prettier": "^3.5.3",
+    "tailwindcss": "^4.1.12",
+    "vite": "^6.3.5"
+  }
+}

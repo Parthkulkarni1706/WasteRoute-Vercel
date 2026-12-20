@@ -1,0 +1,9 @@
+.env
+.env.*
+local-data
+private-data
+dist
+node_modules
+*.log
+*.key
+*.pem
